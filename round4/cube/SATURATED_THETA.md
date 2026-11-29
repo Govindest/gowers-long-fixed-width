@@ -1,0 +1,11 @@
+# A bounded width-five screen at uniform spectral equality
+
+Two chronological width-five incidence graphs from the prior theta scan have uniform incidence norm exactly \(\sqrt5\): thetas with arm lengths \((4,4,4)\) and \((2,6,6)\). This means any edge attached to the same connected component makes the norm strictly exceed \(\sqrt5\). Also, any imbalance of their label contributions with respect to positive left and right Perron vectors yields a strict weighted violation.
+
+To verify equality, set the endpoint vertex masses to 1. For \((4,4,4)\), along each length-four path the three internal masses are \(\sqrt5/3,2/3,\sqrt5/3\). For \((2,6,6)\), the one internal mass on the short path is \(2/\sqrt5\). The internal masses on each longer path, in order, are \(3/(2\sqrt5),1/2,1/\sqrt5,1/2,3/(2\sqrt5)\). The sum of incident neighboring masses is \(\sqrt5\) times the vertex mass at every vertex.
+
+Splitting these vectors into their row and column parts gives a top pair of left and right singular vectors. Fix them and optimize over the four or five label weights as a Euclidean dot product. The tangent contributions for the five labels are the sums of products of Perron masses over their edges. If the sums are unequal, the uniform label vector is suboptimal. Up to common factors the edge masses on \((4,4,4)\) are \((3,2,2,3)\) along each path. For \((2,6,6)\) they are \((8,8)\) along the short path and \((6,3,2,2,3,6)\) along the long paths.
+
+The [bounded SAT screen](saturated_theta.py) searched all five label-imbalance cases, all possible pendant edges and all possible chords for both shapes. Every search returned UNSAT within its five-second limit. These negative searches are not accompanied by checked proof traces. The result rules out no weighted violation that leaves the Perron-direction tangent unchanged and perturbs the left or right vectors at higher order. The full width-five theorem remains open.
+
+For the attachment criterion, extend the positive vector by a zero coordinate if a new vertex is required. If an edge is added between occupied vertices the Rayleigh quotient increases directly. If it is pendant, add a small positive mass on the new endpoint, so the numerator increases to first order and the denominator to second order. A connected extension of a graph contains such a pendant attachment or chord as a subgraph.
