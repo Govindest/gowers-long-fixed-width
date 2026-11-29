@@ -1,0 +1,3 @@
+'GowersLongWidthFour.connectedBranchBound_of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_list_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]

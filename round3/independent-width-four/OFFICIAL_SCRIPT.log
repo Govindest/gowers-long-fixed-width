@@ -1,0 +1,27 @@
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:155:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:223:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:240:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:285:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:292:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:299:8: warning: declaration uses `sorry`
+'GowersLongWidthThree.widthThree_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.no_alternating_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.rectangular_eq_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.widthThree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFourDescent.no_normalized_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFourDescent.Core.no_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.row_degree_two_of_no_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.support_ge_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.twoRegular_of_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.tight_square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.oriented_core_row_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.oriented_core_col_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.oriented_core_row_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.square_upper_of_cycleMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.additive_upper_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_upper_list_of_cycleMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.noExceptional_of_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_upper_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_rectangular_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

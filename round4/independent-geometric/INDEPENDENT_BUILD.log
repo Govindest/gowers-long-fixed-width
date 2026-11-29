@@ -1,0 +1,89 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:155:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:223:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:240:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:285:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:292:8: warning: declaration uses `sorry`
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:299:8: warning: declaration uses `sorry`
+'GowersLongWidthThree.widthThree_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.no_alternating_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.rectangular_eq_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.widthThree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.four_support_ge_five_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.widthThree_upper_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.widthThree_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRelaxation.pairwise_comparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRelaxation.has_directed_triangle' does not depend on any axioms
+'GowersLongRelaxation.subset_support_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRelaxation.type_class_arithmetic' depends on axioms: [propext]
+'GowersLongWidthFour.widthFour_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFourDescent.no_normalized_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFourDescent.Core.no_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.row_degree_two_of_no_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.support_ge_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.twoRegular_of_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.tight_square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.oriented_core_row_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.oriented_core_col_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.oriented_core_row_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.square_upper_of_cycleMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.additive_upper_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_upper_list_of_cycleMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.noExceptional_of_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_upper_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_rectangular_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.finite_rank_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.permutation_of_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.hasRanks_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.t124_false' depends on axioms: [propext]
+'GowersLongForbiddenTrees.p2plus_false' depends on axioms: [propext]
+'GowersLongReweighted.type_class_length_320' depends on axioms: [propext]
+'GowersLongReweighted.type_class_length_370' depends on axioms: [propext]
+'GowersLongRelaxation.comparable_pack' depends on axioms: [propext, Quot.sound]
+'GowersLongRelaxation.product_support_table' depends on axioms: [propext]
+'GowersLongRelaxation.product_support_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRectangular.rectangular_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRectangular.rectangular_of_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRectangular.rectangular_balanced' depends on axioms: [propext]
+'GowersLongRectangular.rectangular_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRectangular.rectangular_subbound' depends on axioms: [propext]
+'GowersLongWidthFour.incidence_subgraphIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.cycle_indices_twoRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.cycle_component_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.coresIsolated_of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.occupiedEdgesEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.occupiedGraph_tree_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_of_connected_restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_subcubic_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_of_connected_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_of_subcubic_branch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongTree.tripodArms124_of_three_branches_in_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongTree.tripod124_of_three_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongTree.extendedDoubleStar_of_close_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongTree.no_three_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+/var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/gowers-geometric-snapshot.sbwvq6O3/round4/forbidden-lift/ForbiddenLift.lean:211:57: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/gowers-geometric-snapshot.sbwvq6O3/round4/forbidden-lift/ForbiddenLift.lean:214:57: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'GowersLongForbiddenTrees.hasRanks_of_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.not_incidence_t124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.not_incidence_p2plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.not_patternEmbedding_t124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.not_patternEmbedding_p2plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.noTripod124_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.noExtendedDoubleStar_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_list_geometric_of_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_geometric_of_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.occupied_branch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.occupied_no_adjacent_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.sideBranchBound_of_noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.connectedBranchBound_of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_list_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 187.84
+user 106.43
+sys 66.96

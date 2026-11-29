@@ -1,0 +1,17 @@
+{"lengths": [1, 1, 1], "patterns": 29, "learned_clauses": 17298, "cnf_lrat_sha256": "4b39a2ea5c566848c4543a2787a1c6729ca584de3277854f8490d1dd927b214d"}
+{"lengths": [1, 1, 2], "patterns": 52, "learned_clauses": 47839, "cnf_lrat_sha256": "d4bb9ee1e2352a14b7d1ab2bf6379be9e98bb5519df51606ec490781b76f059d"}
+{"lengths": [1, 1, 3], "patterns": 34, "learned_clauses": 28543, "cnf_lrat_sha256": "257fba2358745b61c9792d193a8cc79e7694c5017157fa2b647f4525328b5bea"}
+{"lengths": [1, 2, 2], "patterns": 56, "learned_clauses": 61069, "cnf_lrat_sha256": "a161849cc72be84f60ac046e15a93b68dc75cd5ad3edfcfab87a44f19d4eb6d3"}
+{"lengths": [1, 1, 4], "patterns": 52, "learned_clauses": 60054, "cnf_lrat_sha256": "06610bf3285f385f68c4bd08cc790ece23279207953b310b79e0e9ea6c73a8a2"}
+{"lengths": [1, 2, 3], "patterns": 56, "learned_clauses": 70173, "cnf_lrat_sha256": "34bea671bdd930f6e0d78affd99a5757a328343c5947c8b471aa01efdac52205"}
+{"lengths": [2, 2, 2], "patterns": 35, "learned_clauses": 39484, "cnf_lrat_sha256": "9ee6fc03d6c20eb5e51ae146cfdc7238e9312ce03c8b0b61e79c1b1da69e74c6"}
+{"lengths": [1, 1, 5], "patterns": 34, "learned_clauses": 31945, "cnf_lrat_sha256": "741c72c0fb2898f8891981317276bb986921f7ed978feb35f8f39f3b95004d39"}
+{"lengths": [1, 2, 4], "patterns": 56, "learned_clauses": 72059, "cnf_lrat_sha256": "d1b5b1add4ac2ff392e81758c9be4b2518e93a46273b181c04ed220f41f1a04c"}
+{"lengths": [1, 3, 3], "patterns": 35, "learned_clauses": 41494, "cnf_lrat_sha256": "8bd4d28f6727e1144e977150df9c3ad3e9f0c35188dbddab8d643dbe39f37088"}
+{"lengths": [2, 2, 3], "patterns": 56, "learned_clauses": 97761, "cnf_lrat_sha256": "ae53d21dceba0667e40e096045edd453d23da7bab0334bd033f2d2cf4cd77053"}
+{"lengths": [1, 1, 6], "patterns": 52, "learned_clauses": 66568, "cnf_lrat_sha256": "7a2d2d03c384e11bc62e6963e23251eb1ced083a31c4d3f1f108e267e35331be"}
+{"lengths": [1, 2, 5], "patterns": 56, "learned_clauses": 74936, "cnf_lrat_sha256": "57808a59024b4d437b98b3610c219634f09b99892850f68f1b3d61f673548d75"}
+{"lengths": [1, 3, 4], "patterns": 56, "learned_clauses": 106562, "cnf_lrat_sha256": "2a0451bd9475ad426f205a9dd22d8457c03fb56213fd0c6d5d7611e3a20348a7"}
+{"lengths": [2, 2, 4], "patterns": 37, "learned_clauses": 54080, "cnf_lrat_sha256": "02b1fe76bfeb25ca065e0f599f49a43f6ab6f0ed380305f05e371101827af813"}
+{"lengths": [2, 3, 3], "patterns": 56, "learned_clauses": 122161, "cnf_lrat_sha256": "23bbf5029c2df61cd907dc2fa4ec1c39fe1847ada89127f1a9f6429fe74ab8cd"}
+{"patterns": 752, "learned_clauses": 992026}

@@ -1,0 +1,13 @@
+{"adjacent_degree_three_rows": {"2": 5, "0": 355}, "leaf_extensions": {"0": 230, "1": 10}}
+{"shape": "three branch vertices on a path", "distances": [3, 3], "widths": [4, 5, 7], "points": 11, "status": "UNSAT"}
+{"shape": "three branch vertices on a path", "distances": [3, 4], "widths": [4, 7, 6], "points": 12, "status": "UNSAT"}
+{"shape": "three branch vertices on a path", "distances": [3, 5], "widths": [4, 6, 8], "points": 13, "status": "UNSAT"}
+{"shape": "three branch vertices on a path", "distances": [4, 4], "widths": [4, 5, 9], "points": 13, "status": "UNSAT"}
+{"shape": "three branch vertices on a path", "distances": [4, 5], "widths": [4, 7, 8], "points": 14, "status": "UNSAT"}
+{"shape": "three branch vertices on a path", "distances": [5, 5], "widths": [4, 7, 9], "points": 15, "status": "UNSAT"}
+{"shape": "two branch vertices with an extended arm", "distances": [3, 0], "widths": [4, 5, 4], "points": 8, "status": "UNSAT"}
+{"shape": "two branch vertices with an extended arm", "distances": [4, 0], "widths": [4, 4, 6], "points": 9, "status": "UNSAT"}
+{"shape": "two branch vertices with an extended arm", "distances": [5, 0], "widths": [4, 6, 5], "points": 10, "status": "UNSAT"}
+{"shape": "minimal overweight tripod", "distances": [2, [2, 3]], "widths": [4, 4, 4], "points": 7, "status": "UNSAT"}
+{"shape": "minimal overweight tripod", "distances": [1, [3, 4]], "widths": [4, 4, 5], "points": 8, "status": "UNSAT"}
+{"shape": "minimal overweight tripod", "distances": [1, [2, 6]], "widths": [4, 5, 5], "points": 9, "status": "UNSAT"}

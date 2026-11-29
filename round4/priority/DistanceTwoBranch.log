@@ -1,0 +1,7 @@
+'GowersLongWidthFour.distance_two_branch_other_columns_are_leaves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GowersLongWidthFour.distance_two_branch_only_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.branch_pair_of_common_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.occupied_branches_separated_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.three_occupied_branches_of_large_side' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+# Verification scope
+
+[Width three](round2/lean/WidthThreeUpper.lean) and [width four](round3/lean-upper/WidthFour.lean) prove their exact square-side formulas against the original strict majority order from Formal Conjectures. Width four includes the additive rectangular bound. The [independent build report](round3/independent-width-four/REPORT.md) checks exact attainment, the zero-side case and the permitted axioms.
+
+[The full geometric rectangle theorem](round4/lean/WidthFourGeometric.lean) applies to all natural rectangle sides and uses the same exact maximum. The Lean assembly connects the restricted incidence graph, connected-component counting, generic no-three-branches theorem and the finite certificate lift. Its transitive axioms are only propext, Classical.choice and Quot.sound. A [fresh independent build](round4/independent-geometric/REPORT.md) rebuilt all 25 active Lean modules and checked 27 source and configuration hashes.
+
+[Finite incidence exclusions](round4/lean/ForbiddenTrees.lean) use a complete executable search over label and rank assignments. The two closed exclusions are kernel-checked with only propositional extensionality reported. The [relaxation seed](round2/lean/RelaxedSeed.lean) and [reweighted factorial comparisons](round4/priority/ReweightedCertificate.lean) are checked in Lean. Lean also verifies [lexicographic comparability and the closure arithmetic table](round4/lean/RelaxationProduct.lean). The paper proves the general product support count and entropy passage mathematically.
+
+The [weighted width-four proof](round4/cube/WEIGHTED_WIDTH_FOUR.md) uses the isolated-cycle and tree classification. Its two finite-state path checkers differ in chronology detection, and separate determinant algorithms verify the bounded tripod cases. Claude Opus independently replayed the transfer and tripod verifiers and reviewed the leaf-collapse proof. The [unweighted spectral argument](round3/lean-upper/TREE_SPECTRUM.md) also gives the rectangular bound.
+
+The [width-five discharging proof](round4/width-five/DISCHARGING.md) specifies the coverage of the finite templates. Independent positive-hint RUP replay checks the resulting LRAT certificates. Claude Opus reviewed the discharging and slicing inequalities. The [bounded-kernel analysis](round4/width-five/BOUNDED_KERNELS.md) describes the finite classification.

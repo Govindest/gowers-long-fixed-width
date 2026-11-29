@@ -1,0 +1,9 @@
+{"family": [1, 1, 7], "patterns": 34, "learned_clauses": 38145, "cnf_lrat_sha256": "c598098ffe8577148d81423d76d13390ce4529128ffe5d0894c25f69e9ef9a60"}
+{"family": [1, 2, 6], "patterns": 56, "learned_clauses": 77864, "cnf_lrat_sha256": "16b4cac4b96a1d0964207bd57fb8d5ddf4942ab9044d6087702b9365f1d74c46"}
+{"family": [1, 3, 5], "patterns": 37, "learned_clauses": 52626, "cnf_lrat_sha256": "31130a1a31ecdc62d879d3e82144252c3b623bb036a10a121fd4fd3979852d89"}
+{"family": [1, 4, 4], "patterns": 56, "learned_clauses": 96563, "cnf_lrat_sha256": "ffac92a817bf94ccdfd2885050f665e4bbbd3aa53158c5fa1797f5d21a20980a"}
+{"family": [2, 2, 5], "patterns": 56, "learned_clauses": 123378, "cnf_lrat_sha256": "12db56a09b47c72437dc3c8f8eac21caec3e91a6986290f7db8dab68d489fde3"}
+{"family": [2, 3, 4], "patterns": 56, "learned_clauses": 131331, "cnf_lrat_sha256": "ac0ae73f9e1e58e2942668b2b9985afa6488883ffea35f5ad7eee3804bc02136"}
+{"family": [3, 3, 3], "patterns": 34, "learned_clauses": 64430, "cnf_lrat_sha256": "2b01c3c3764702e8e9e36b5b88bc48287d7cc461ddabd2088cdb042690b09861"}
+{"family": "4-cycle with length-one stem", "patterns": 1, "learned_clauses": 769, "cnf_lrat_sha256": "b031790b8348495499ae414b63aed906f4953027d8b01dfbb30f3be4f8c50e74"}
+{"family": "two adjacent (3,3,3) branches", "patterns": 359, "learned_clauses": 1789906, "cnf_lrat_sha256": "65a222684835a12d3b8bdd8964c53694cbfe57ca28d6e80ddf50c6db7afd3cf1"}

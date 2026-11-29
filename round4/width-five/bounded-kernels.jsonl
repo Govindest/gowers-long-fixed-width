@@ -1,0 +1,7 @@
+{"branches": 2, "edges": 9, "counts": {}}
+{"branches": 2, "edges": 10, "counts": {"non-bipartite": 3, "UNSAT": 3}}
+{"branches": 2, "edges": 11, "counts": {"non-bipartite": 8, "UNSAT": 4}}
+{"branches": 4, "edges": 20, "counts": {"UNSAT": 19, "non-bipartite": 15}}
+{"branches": 4, "edges": 21, "counts": {"non-bipartite": 114, "UNSAT": 14}}
+{"branches": 4, "edges": 22, "counts": {"UNSAT": 101, "non-bipartite": 271}}
+{"branches": 4, "edges": 23, "counts": {"non-bipartite": 713, "UNSAT": 116}}

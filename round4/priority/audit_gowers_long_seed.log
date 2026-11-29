@@ -1,0 +1,7 @@
+ten_point_grid 10 (3, 5, 7, 8, 10, 11)
+five_point_grid 5 (3, 5, 7, 8, 9)
+figure_2a 28 (3, 5, 7, 8, 9, 11)
+figure_2b 9 (3, 5, 7, 8, 9, 11)
+finite type length 320 passes
+finite type length 370 passes
+weighted exponent 1.515712517433 > 15157/10000 (exact)

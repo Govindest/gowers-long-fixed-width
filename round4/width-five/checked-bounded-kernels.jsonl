@@ -1,0 +1,7 @@
+{"family": [2, 9], "patterns": 0, "learned_clauses": 0, "cnf_lrat_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"family": [2, 10], "patterns": 3, "learned_clauses": 3138, "cnf_lrat_sha256": "0e3fd26e6618ade273aa09ea6703e73552e43ba20dbde054928af79677d6d532"}
+{"family": [2, 11], "patterns": 4, "learned_clauses": 4234, "cnf_lrat_sha256": "0135ac0ad98b0a23aa30c37ccbafb6441651bcfd5b242836ecc45ccec541d281"}
+{"family": [4, 20], "patterns": 19, "learned_clauses": 43792, "cnf_lrat_sha256": "c31bdbda3276d0999cc28ed67936d6d6dbbe9a32a9754133321667be2d6c3a9a"}
+{"family": [4, 21], "patterns": 14, "learned_clauses": 30495, "cnf_lrat_sha256": "0368cb5b4e377bd780026e54d7800899b6acb51fb2de7c46410b7515e8085ebe"}
+{"family": [4, 22], "patterns": 101, "learned_clauses": 240211, "cnf_lrat_sha256": "ae2ec7193e39c918e460b5922f3d88ddaa91434cec1b7ca6977330235bd44ea2"}
+{"family": [4, 23], "patterns": 116, "learned_clauses": 300709, "cnf_lrat_sha256": "37040f73c96ec6c831c700d93317d23ff07d572e1a990efc1c973eed529c7ce6"}

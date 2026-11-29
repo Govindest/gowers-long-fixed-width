@@ -1,0 +1,30 @@
+# Priority audit for the width-four Gowers–Long formula
+
+**Attribution update.** Gowers and Long's first grid in §3.3 is the ten-point seed below, and they already amplify it by distortion and products. See [the primary-source follow-up](../round4/priority/PRIORITY_FOLLOWUP.md). The refinement concerns retaining the local support exclusions.
+
+Audited 29 November 2026. The target is the maximum length of a chronologically 2-increasing sequence of triples in ([4]	imes[n]	imes[n]). The local [proof](../width4/REPORT.md) gives (F(4,n,n)=2n-(nmod2)), with the stronger structural conclusion that every connected component of its projected bipartite incidence graph is a tree or an isolated cycle of length divisible by four.
+
+**Verdict.** The exact all-(n) formula, the upper bound (F(4,b,c)le b+c), and the full cycle classification did not surface in the checked sources. The lower construction is a mixed-radix instance of an older digit construction. The incidence graph and restrictions on some cycle words are prior art. The strongest supported claim is a provisionally new width-four upper bound and parity classification. Cite the shared background in the [width-three priority audit](WIDTH_THREE_PRIORITY.md).
+
+## Closest mathematical antecedents
+
+- Loh's §2.2 Lemma 2.2 and §2.3 Observation 2.2 supply the labelled bipartite graph and ordered induced-matching property. In the present proof this is the two-lane restriction. Loh's Lemma 2.1 gives the equivalence with the asymmetric ordered Ramsey threshold. With paths counted in vertices the sharp threshold is (2n-(nmod 2)+1) vertices, forcing a path on five vertices avoiding colour 1 or a path on (n+1) vertices avoiding either colour 2 or colour 3. [Loh, first posted 27 May 2015, v2 §2](https://arxiv.org/html/1505.07312v2).
+- Gowers–Long §4.1 Condition 3 gives the same two-lane restriction. Their Proposition 4.5 uses the labelled bipartite incidence graph and excludes a cycle whose cyclic word consists of two identical halves. This applies even to 2-comparable sets. Proposition 4.10 supplies the five-point ((9,5))-free consequence for sequences and the six-point ((10,6))-free consequence for comparable sets. At width four a five-edge alternating path can use (4+3+3=10) ranks, so the direct argument by their five-point exclusion that works at width three stops here. [Gowers–Long, first posted 27 September 2016, v2 §4](https://arxiv.org/html/1609.08688v2).
+- Gowers–Long Proposition 1.4 and the digit description in Proposition 1.12 give the mechanism for the lower bound. In lexicographic order on ((k,i,j)), take the three projections ((i,j),(k,i),(k,j)) with (i,jin{0,1}) and (kin[lfloor n/2
+floor]). Rank the projection pairs lexicographically. This gives the four-point block and its successive copies. Append a point with both projected ranks unused and above the preceding points when (n) is odd. The positive even case (n=4) is an explicit older exact instance in their cubical Table 1 and OEIS A341822. The (n=2) case is also immediate from uniqueness of the projected coordinate pair and the four-point construction. [Gowers–Long §1](https://arxiv.org/html/1609.08688v2) · [OEIS A341822](https://oeis.org/A341822).
+- Tidor–Wang–Yang Question 1.19 and Gowers–Long Conjecture 6.1 already ask for the general rectangular (sqrt{abc}) bound. An affirmative answer would give the upper bound (2n) here. It would still leave the loss of one at odd (n) to be proved. Tidor–Wang–Yang's Theorem 1.48 concerns tournaments satisfying specific decomposition hypotheses. Their Observation 4.3 restates ordered induced matchings and Corollary D.4 studies directed comparability triangles and ordered surfaces. Neither these results nor their Appendix A eight-point example in a (6	imes4	imes4) box yields the four-label cycle classification. The example uses all six first-coordinate values. [Tidor–Wang–Yang, 14 August 2016 v1, 22 September 2016 v2](https://arxiv.org/html/1608.04153v2) · [Gowers–Long §6](https://arxiv.org/html/1609.08688v2).
+
+## Explicit separation from prior local restrictions
+
+The abstract induced-matching reduction alone even allows more than (2n) edges. Subdivide each edge of (K_4). Label the incidence from original vertex (v) into the subdivision vertex ({v,w}) by (w). For each label (w), its edges form an induced matching because among the branch endpoints (v
+e w) only (v) meets ({v,w}). This graph has 12 edges and side sizes 4 and 6. Include its disjoint transpose with the same labels to obtain 24 edges on sides of size 10.
+
+The bare repeated-word and small-support exclusions also permit a ten-cycle. In incidence-cycle order the following ten triples form a 2-comparable set:
+[
+(1,1,1),(2,1,3),(4,2,3),(1,2,2),(3,5,2),(4,5,5),(2,3,5),(1,3,4),(4,4,4),(3,4,1).
+]
+Consecutive pairs share alternately their second and third ranks, including the last and first pair. The label word (1241342143) has different halves. Exact checks of all 45 pairs, 252 five-point subsets and 210 six-point subsets give pairwise comparability and respective minimum total coordinate supports 10 and 11. The strict majority relations on ((1,3,4),(3,4,1),(4,2,3)) form a directed triangle. This example identifies a specific extra task handled by the chronological argument in the local proof.
+
+## Search scope
+
+Targeted index searches used the equation, odd/even form, four-slice and four-label variants, cycle parity, ordered induced matchings, asymmetric colour avoidance, and the ordered-Ramsey threshold with a path on five vertices. No earlier matching exact or formal result surfaced. The broader record in the [width-three audit](WIDTH_THREE_PRIORITY.md) applies. In particular, the related cubical OEIS values and Formal Conjectures/LeftToSolve artifacts cover special instances or separate statements. Zavalnij–Szabó's EURO 2022 abstract leaves possible earlier numerical overlap since the searched boxes were unspecified. The literature finding is subject to the limits of indexed and accessible sources. [EURO 2022 primary abstract, p. 167, session TC-13](https://pure.hanken.fi/ws/portalfiles/portal/39639524/program_euro32.pdf).

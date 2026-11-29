@@ -1,0 +1,18 @@
+# Fixed-width constructions beyond width four
+
+Let \(k_1+\cdots+k_r\le k\) be positive integers and choose a common multiple \(T\) of the \(k_i\). Allocate successive first-axis intervals of widths \(k_i\), and successive second-axis intervals of widths \(T/k_i\). In the \(i\)-th rectangle list all \(T\) ordered pairs of ranks in lexicographic order and assign distinct third values \(1,\ldots,T\) in that order. Within a rectangle the third coordinate increases and at least one other coordinate increases. Across rectangles the first and second coordinates increase. This gives \(rT\) points in a box of widths \(k,B,T\), where \(B=T\sum_i1/k_i\).
+
+Concatenate this box and its transpose in the last two axes, placing the two last-axis supports of the second copy strictly after those of the first. The first-axis labels can be reused unchanged. The resulting square block has side \(B+T\), width \(k\), and \(2rT\) points. Concatenating further copies yields
+\[
+\liminf_{n\to\infty}\frac{F(k,n,n)}n
+\ \ge\ \frac{2r}{1+\sum_i1/k_i}.
+\]
+For \(k=3\), the partition \(1+2\) reproduces the coefficient \(8/5\); \(2+2\) gives the width-four even construction. At \(k=5\), \(2+3\) gives a \(5\times5\times6\) box with 12 points and an \(11\times11\) square block with 24 points. Hence the coefficient for width five is at least \(24/11\). This does not claim optimality. The digit-block construction builds on the construction for square cubes in Gowers–Long's original paper. [Gowers–Long](https://arxiv.org/pdf/1609.08688)
+
+## Small exact checks and structural tests
+
+The recorded exact fixed-width maxima for \(n=1,\ldots,10\) at width five are \(1,4,6,8,10,13,15,17,19,21\). The deterministic branch-and-bound used the same proven safe dominance reduction as the earlier rectangular search. The \(24\)-point side-11 construction shows why fitting a linear formula to the first ten values is unreliable. [Exact maxima and witnesses](width5-initial.jsonl)
+
+A possible approach to upper bounds is to count degree-three vertices of the 2-core of the last-axes incidence graph. In width five its maximum degree is three. Degree five at a vertex forces all its neighbors to be leaves by the slice restriction. For degree four in a 2-core, write the incident labels \(a_1<\cdots<a_4\) and their opposite-axis ranks \(z_1<\cdots<z_4\). Each neighbor must meet an edge of the missing label \(d\). The four ranks at the other endpoints of these four \(d\)-edges are increasing. Ties with the original \(a_i\) force each rank above the center when \(a_i<d\), and below it when \(a_i>d\). Thus \(d\) is extreme. If \(d=5\), the first of the four new endpoints must be a leaf: any additional edge there has another label \(a_j\) and a smaller opposite-axis rank than \(z_1\), contradicting the corresponding original \(a_j\)-edge and its rank at least \(z_1\). The \(d=1\) argument reverses all ranks. This contradicts membership in the 2-core.
+
+The first examples with positive excess had branch distance five, but the exact shape search disproves distance-five separation. Two four-cycles joined by a path of length four give a valid width-five shape with last-axis sizes \(5,6\) and 12 incidence edges. Two six-cycles can have branch distance two. Disjoint charging by radius-two balls therefore does not give a general width-five proof. The recorded SAT scope is just two disjoint cycles joined by a path; it does not classify arbitrary 2-cores. Weighted norm experiments on all verified small optimal supports and the SAT witnesses found no violation. [Exact incidence encoder](cycle-automaton/dumbbell_width5.py) · [Witnesses and scope](cycle-automaton/dumbbell-width5.jsonl)

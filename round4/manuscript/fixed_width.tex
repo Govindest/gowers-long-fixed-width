@@ -1,0 +1,642 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage[margin=1in]{geometry}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\ltwo}{<_{2}}
+\newcommand{\F}{F}
+\title{Fixed-width bounds for two-increasing sequences}
+\author{Govind Ramanan}
+\date{Research manuscript, 29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(\F(a,b,c)\) be the maximum length of a sequence of triples in
+\([a]\times[b]\times[c]\) in which each earlier triple is strictly smaller
+than each later triple in at least two coordinates. We prove
+\(\F(3,n,n)=\lfloor 8n/5\rfloor\) and \(\F(4,n,n)=2n-(n\bmod 2)\).
+At width three a classification of small connected components gives sharp
+packing bounds. At width four the projected incidence graph is a
+pseudoforest, every cycle is isolated, and each cycle has length divisible
+by four. We prove the weighted rectangular inequality for width four with
+exact finite certificates. At width five we obtain a bound of
+\(20/9\) for the asymptotic coefficient. Lexicographic amplification
+relates the growth of these coefficients to the cube conjecture.
+Gowers and Long's comparable ten-point example also gives
+an obstruction that survives five local support constraints.
+\end{abstract}
+
+\section{Definition and context}
+Write \([m]=\{1,\ldots,m\}\), with \([0]=\varnothing\).
+For coordinate triples \(p,q\), write \(p\ltwo q\) if at least two
+coordinates increase strictly from \(p\) to \(q\). A sequence
+\(p_1,\ldots,p_m\) is \emph{2-increasing} if \(p_i\ltwo p_j\) whenever
+\(i<j\). In contrast, a set is \emph{2-comparable} if each distinct pair
+is comparable in one direction. A directed triangle is compatible with
+2-comparability and impossible in a 2-increasing sequence.
+
+Loh related the cube problem to ordered paths that avoid one of three
+edge colors \cite{loh}. Gowers and Long conjectured
+\(\F(n,n,n)\le n^{3/2}\), and studied its rectangular analogue
+\(\F(a,b,c)^2\le abc\) \cite{gl}. The rectangle also appears in
+Tidor, Wang and Yang \cite{twy}. The present results concern a fixed first
+width and do not decide the cube conjecture.
+
+\begin{theorem}
+For every integer \(n\ge0\),
+\[
+\F(3,n,n)=\left\lfloor\frac{8n}{5}\right\rfloor,\qquad
+\F(4,n,n)=2n-(n\bmod2).
+\]
+For all nonnegative \(b,c\),
+\(\F(3,b,c)^2\le3bc\) and \(\F(4,b,c)\le b+c\).
+\end{theorem}
+
+Use the bipartite incidence graph between occupied \(y\)- and \(z\)-ranks.
+Each triple \((x,y,z)\) contributes one edge \(yz\) with label \(x\).
+No two triples share two coordinates, so the graph is simple. Along
+a row or column, the label and the other rank increase together.
+Within one label, both ranks increase together. All these facts hold for
+2-comparable sets.
+
+\begin{lemma}[Slice restriction]\label{slice}
+A triple cannot share \(y\) with one triple and \(z\) with another
+that has the same label as the first of those two neighbors.
+\end{lemma}
+\begin{proof}
+If the common label of the two neighbors is smaller than the central
+label, the neighbor sharing \(y\) has smaller \(z\), while the neighbor
+sharing \(z\) has smaller \(y\). Thus the two neighbors have opposite
+rank orders in their common label. A larger common label reverses both
+inequalities and gives the same contradiction. The two neighbors cannot
+be the same point by simplicity. This restriction is part of the induced
+matching representation in \cite[Section 2.2]{loh} and
+\cite[Section 4.1]{gl}.
+\end{proof}
+
+\section{Width three}
+Consider the graph on triples in which an edge marks an equality in \(y\)
+or \(z\). Three triples sharing one rank form an isolated triangle by
+Lemma~\ref{slice}. Elsewhere there is at most one incident edge of each
+mark. Thus components are paths or alternating cycles. Every three
+consecutive labels on an alternating path are distinct, so the first
+coordinate repeats with period three.
+
+Five consecutive distinct triples on an alternating path would use at
+most three values on each axis. This contradicts the \((9,5)\)-exclusion
+for 2-increasing sequences in \cite[Proposition 4.10]{gl}. Any remaining
+cycle would have length a multiple of both two and three and include
+such a five-vertex path. The possible components therefore have
+\[
+(m,b,c)\in \{(1,1,1),(2,1,2),(3,2,2),(4,2,3),(3,1,3)\},
+\]
+up to exchanging the last two entries. Here \(m\) counts triples and
+\(b,c\) count occupied ranks. Each type obeys \(5m\le4(b+c)\)
+and \(m^2\le3bc\). The rank supports are disjoint across components.
+Summing the first inequality and applying Cauchy--Schwarz to the second
+prove the stated upper bounds for width three.
+
+For the matching construction let
+\[
+ Q=((1,1,1),(1,2,2),(2,1,3),(3,2,3)).
+\]
+It has type \((4,2,3)\). Concatenating \(Q\) and its last-axis transpose on
+disjoint successive rank intervals gives eight points on square side five.
+Between two successive intervals both \(y,z\) increase, so labels can
+be reused. Write \(n=5q+r\). Use \(q\) copies of the square block,
+then use the following additional lists on square side \(r\).
+\[
+\begin{array}{ccl}
+r&\text{length}&\text{list}\\
+0&0&\varnothing\\
+1&1&(1,1,1)\\
+2&3&(1,1,1),(2,1,2),(3,2,2)\\
+3&4&Q\\
+4&6&(1,1,1),(2,1,2),(3,1,3),(1,2,4),(2,3,4),(3,4,4).
+\end{array}
+\]
+The listed orders are 2-increasing and the lengths are
+\(\lfloor8r/5\rfloor\). An equivalent four-point block occurs by deleting
+one point from the five-point example of \cite[Section 3.3]{gl}.
+The exact evaluation above uses its sharp packing with the component
+classification.
+
+\section{Width four}
+\subsection{Pseudoforest bound}
+In the incidence graph's 2-core a vertex of degree four is impossible:
+every one of its neighbors would have degree one by Lemma~\ref{slice}.
+If a row of degree three remains in the core, let its three labels be
+\(a_1<a_2<a_3\), on columns \(Z_1<Z_2<Z_3\). Each column has a second
+edge whose label is the unique missing label \(d\). Write \(Y_i\) for
+the rows of these three \(d\)-edges, and \(Y\) for the original row.
+Their common label gives \(Y_1<Y_2<Y_3\). The order in each column gives
+\(Y_i>Y\) when \(a_i<d\) and \(Y_i<Y\) when \(a_i>d\). These conditions
+force \(d=1\) or \(d=4\). With \(d=4\), an additional edge in row \(Y_1\)
+would have a label \(a_j\) and a column smaller than \(Z_1\), while
+the original edge of that label in row \(Y<Y_1\) has column at least
+\(Z_1\). This violates the common-label order. Reversing ranks covers
+\(d=1\), and exchanging axes covers column vertices. Each connected
+component is consequently a tree or unicyclic, since removal of leaves
+preserves connectivity of a nonempty core. Thus its edge count is at
+most its vertex count. Summation proves \(\F(4,b,c)\le b+c\).
+This argument uses only pairwise comparability.
+
+\subsection{Cycles and switches}
+Take any simple incidence cycle and restrict to its triples. Each point
+has one row and one column mate. The two mates have different labels by
+Lemma~\ref{slice}. Call labels 1 and 2 low and labels 3 and 4 high.
+A point is exceptional if both mates are in the other group.
+
+\begin{lemma}\label{pair}
+Exceptional points are paired along an equality between labels 1 and 4.
+For a paired exceptional low and high, their other mates have labels
+3 and 2, respectively.
+\end{lemma}
+\begin{proof}
+Exchange \(y,z\) if necessary to express an exceptional low point and
+its two mates as
+\[
+ p=(a,L,M),\quad q=(3,L,B),\quad v=(4,H,M),
+ \qquad B>M,\ H>L.
+\]
+Let \(b\) be the other low label. The other mate of \(v\) can have label
+\(b\) or 3. Label 3 would invert its order with \(q\), so it has label
+\(b\). The other mate of \(q\) can have label \(b\) or 4. Label \(b\)
+would invert its order with the other mate of \(v\), so it has label 4.
+It follows that \(v\) is exceptional. Reverse all three rank orders
+to apply the dual argument at \(v\). Its label-2 neighbor then has
+its other neighbor in label 1. If \(a=2\), that other neighbor is \(q\),
+in label 3, a contradiction. Thus \(a=1,\ b=2\).
+\end{proof}
+
+Call a pair from Lemma~\ref{pair} a switch. Mark same-group edges and
+switches in the alternating equality graph along the cycle. Each
+point has exactly one marked incident edge. Hence marked edges
+are all of the same coordinate type. If there is a switch, exchange
+axes to make that type \(z\). Rows have mixed pairs. Columns have
+homogeneous pairs or switches. At one switch the four distinguished
+points are
+\[
+ p=(1,L,M),\quad v=(4,H,M),\quad
+ q=(3,L,B_0),\quad t=(2,H,a_0),\qquad a_0<M<B_0,\quad L<H.
+\]
+
+\begin{lemma}\label{desc}
+A 2-increasing cycle has no switch.
+\end{lemma}
+\begin{proof}
+For \(g=(3,U,B)\) with \(U\le L\) and \(B>M\), its high column mate is
+\(s=(4,S,B)\) with \(S>H\). The low row mate \(w\) of \(s\) has
+column \(A<B\). If \(A>M\), then \(g\ltwo v\ltwo w\ltwo g\),
+a contradiction. Column \(M\) is already occupied by the switch,
+so \(A<M\). Label 1 for \(w\) contradicts order with \(p\).
+Hence \(w=(2,S,A)\) and lane 2 order with \(t\) gives \(A>a_0\).
+Its column mate \(u=(1,U',A)\) satisfies \(U'<L\).
+Let \(g'\) be the high row mate of \(u\), on column \(B'>A\).
+If \(B'<M\), then \(p\ltwo t\ltwo g'\ltwo p\), and equality is
+again excluded by occupancy. Thus \(B'>M\). Label 4 for \(g'\)
+contradicts the order with \(v\). So \(g'=(3,U',B')\).
+
+Starting at \(g=q\) yields \(U'<L\), hence \(B'<B_0\).
+A strict decrease of \(B\) decreases \(S\) in lane 4, then \(A\) in
+lane 2, then \(U'\) in lane 1, then \(B'\) in lane 3. Repetition
+would give an infinite strict descent of natural numbers above \(M\).
+\end{proof}
+
+After a possible exchange of axes, rows of the cycle are mixed and
+columns are homogeneous. The number of low points equals the number
+of rows and is twice the number of low columns, so the row count is
+even. The same count holds for columns, and each label appears half
+as many times as there are rows.
+
+\begin{lemma}\label{isolate}
+Every cycle is an isolated incidence component.
+\end{lemma}
+\begin{proof}
+Orient the cycle as above. Any extra point in a mixed row has a label
+in the same group as one of its two points. If its label is higher
+than that point's label, the shared row forces a larger column.
+But the column mate of the original point has the new label and a
+larger row, so common-label order forces a smaller column instead.
+The lower-label case reverses the inequalities.
+
+For an extra point \(v\) in a low column \(Z_0\), its label is high
+and its row is larger than both low rows. Let \(q\) be the high row
+mate of one of the two original low points. Its column is above
+\(Z_0\). If \(q\) is in the lane of \(v\) there is an inversion.
+Otherwise let \(r\) be the high column mate of \(q\), in the lane
+of \(v\). If \(v\) has label 3 then \(r\) has smaller row than \(q\)
+and has column above \(Z_0\), again an inversion. Thus \(v\) has
+label 4 and \(q\) label 3. Now \(r\) has row above \(v\). The low
+row mate \(u\) of \(r\) is above both original low rows and shares
+a lane with one, so \(Z_0<z(u)<z(q)\). This gives
+\(q\ltwo v\ltwo u\ltwo q\), a contradiction. Reversing ranks
+handles an extra point in a high column.
+\end{proof}
+
+If \(2n\) points fit in the square with width four, the pseudoforest
+bound forces use of all ranks and a cycle in every component.
+Lemma~\ref{isolate} implies that every component is itself a cycle,
+so \(n\) is even. For the lower bound concatenate
+\(\lfloor n/2\rfloor\) copies of
+\[
+ (1,1,1),(2,1,2),(3,2,1),(4,2,2)
+\]
+on successive disjoint intervals in \(y,z\), appending a singleton
+if \(n\) is odd. This is the binary digit construction of
+\cite[Propositions 1.4 and 1.12]{gl} restricted to this box.
+It attains the claimed formula.
+
+\section{The weighted inequality at width four}
+
+For a chronological support \(S\), write \(A(u)_{yz}=u_x\) at each
+occupied cell \((y,z)\) with label \(x\), and set all other entries to
+zero. A two-coordinate projection is injective, so this defines a
+matrix. The weighted inequality is equivalent to
+\(\|A(u)\|_{2\to2}\le\|u\|_2\) for nonnegative \(u\).
+
+\begin{theorem}
+Every chronological support in \([4]\times[b]\times[c]\) satisfies
+\[
+\sum_{(x,y,z)\in S}u_xv_yw_z\le\|u\|_2\|v\|_2\|w\|_2.
+\]
+In particular \(F(4,b,c)^2\le4bc\). For positive \(b,c\), equality
+holds exactly when \(b=4c\), \(c=4b\), or \(b=c\) is even.
+\end{theorem}
+
+\paragraph{The tree shapes.}
+The incidence components are trees and isolated cycles by the
+preceding analysis. The two endpoint degrees of an edge sum to at
+most five, since their other labels are disjoint. A vertex of degree
+four is an isolated star center. Two degree-three rows at distance
+two are also isolated with their four leaf columns. To see this,
+write the rows \(A<B\) and the central labels \(i<j\) in column
+\(z\). Label \(j\) is absent at \(A\) and label \(i\) at \(B\).
+Any common label between \(i,j\) would have reversed column order,
+so \(j=i+1\). An extension at the column \(w\) of a common label
+\(d\) in row \(A\) must have label \(j\). If \(d>j\), comparison at
+\(w>z\) forces the new row below \(A\), while lane \(j\) forces it
+above \(B\). If \(d<i\), its row \(C\) satisfies \(A<C<B\), and the
+\(d\)-edge at \(B\) has column \(w'\) with \(w<w'<z\).
+Then \((d,B,w'),(i,A,z),(j,C,w)\) is a directed triangle. Reversal
+and swapping the incidence axes cover the other leaves.
+
+Write \(T(a,b,c)\) for the tree with one center and three arms of
+those edge lengths. The companion enumeration excludes
+\(T(2,2,3)\) and \(T(1,2,4)\). It assigns the edge labels and
+orders on the two rank sets, checks all pairwise comparisons,
+and tests whether their majority tournament is acyclic. Any
+subtree of a chronological incidence tree inherits its rank orders.
+A tree with at least three branch vertices has a median with
+three arms, two of which extend to other branch vertices.
+The branches are at distance at least three, since distance two
+is isolated. Extending each of the two paths by one edge at its
+endpoint gives arms of lengths at least \(1,4,4\), which contain
+\(T(1,2,4)\). With two branch vertices at distance at least three,
+a leaf arm of length at least two similarly gives \(T(1,2,4)\)
+by following the central path and extending it at the other end.
+Thus two-branch trees have four single-edge leaves. The listed
+obstructions leave only the one-branch shapes \(T(1,1,n)\) and
+\[
+T(1,2,2),\quad T(1,2,3),\quad T(1,3,3),\quad T(2,2,2).
+\]
+The same unweighted classification can be compared with Smith's
+spectral-radius-two classification \cite{smith}.
+
+\paragraph{Paths and unbounded trees.}
+In a path let \(e_i\) be its successive edges. No label repeats at
+distance one or two. The finite-state certificate shows that all
+indices \(i\) with matching labels on \(e_i,e_{i+3}\) have the same
+parity. For two consecutive such indices at opposite parity, the
+word would start \(a,b,c,a\), then repeat the four-label pattern
+\(b,c,a,h\) beginning at the second position until the final repeat.
+For each of the 24 assignments of the four ordered labels, the
+certificate checks lengths five and seven directly and initializes
+at length eight. It records rank orders of the first four and last
+four edges. A transition inserts the next rank on the free axis,
+tests chronology among the retained points, and forgets the oldest
+noninitial edge. Dropping constraints only enlarges the permitted
+state sets. They repeat or become empty by phase 17, with phase
+taken modulo four for continuations. Every required terminal
+extension at an even phase fails. The independent replay checks
+the same 270 recorded states by direct initial rank permutations
+and topological deletion.
+
+Associate to a join between successive edges the partition into
+their two labels and the complementary pair. The partitions at
+joins \(i,i+2\) agree exactly when the intervening four labels are
+distinct. Thus one parity has a constant partition, and the joins
+of the other parity use opposite pairs. Orient axes so the joins
+using one pair are at columns. Within either group the columns
+have disjoint row support and squared norms at most the sum of
+the two squared weights in that group. The triangle inequality
+and Cauchy--Schwarz across the two column groups give the bound.
+The same argument applies to an isolated cycle by its alternating
+group structure.
+
+In \(T(1,1,n)\), the two leaf labels complement the first two
+stem labels for \(n\ge2\). For \(n\ge3\), use the leaf matching
+the third stem label to force a repeat at position zero. The path
+partition then groups the two leaves together. The case \(n=2\)
+uses the same partition directly. Collapse the two parallel leaf
+columns to a single column with edge weight equal to the Euclidean
+norm of the two weights. This preserves operator norm. For two
+centers, use a leaf matching the third path edge at each end.
+The repeat parity forces the connecting distance to be even, and
+groups each pair of leaves together. Distance two gives the same
+grouping from the two-lane restriction. Collapse the leaf columns
+and use the path argument. A star with no stem has operator
+norm at most \(\|u\|_2\) directly.
+
+\paragraph{Bounded tripods.}
+Let \(W\) be a bounded tripod's symmetric weighted adjacency
+matrix and let \(Q=\sum_i u_i^2\). For a principal subgraph \(H\)
+on \(t\) vertices, the principal minor at \(\sqrt Q\,I-W\) is
+\[
+Q^{(t\bmod2)/2}
+\sum_{M\text{ a matching in }H}(-1)^{|M|}
+Q^{\lfloor t/2\rfloor-|M|}\prod_{e\in M}u_{\mathrm{label}(e)}^2.
+\]
+Only fixed points and transpositions occur in determinant terms
+on a forest. For every realizable labeling of the bounded
+tripods, each expanded polynomial has nonnegative coefficients
+after substituting the sum of four variables for \(Q\).
+The certificates check 5,588 nonempty principal subsets, with
+an independent recurrence deleting an isolated vertex or a leaf
+and its neighbor. Thus \(\sqrt Q\,I-W\) is positive semidefinite
+and the bipartite operator norm is at most \(\sqrt Q\).
+Components have disjoint row and column supports.
+
+Use all-one label weights for the unweighted rectangle.
+Equality with the two all-one incidence vectors forces constant
+row and column degrees by equality in Cauchy--Schwarz for both
+the matrix and its transpose. Those positive integers multiply
+to four. Degrees \((4,1)\) and \((1,4)\) are realized by star
+tilings on successive rank intervals. Degrees \((2,2)\) give a
+square, where the preceding exact theorem forces even side length.
+
+\section{Width five and uniform coefficients}
+
+For width five the two endpoint degrees sum to at most six.
+In the 2-core every vertex has degree at most three. A vertex
+of degree five would have leaf neighbors. A row of degree four
+in the core would force the same missing label \(d\) on a second
+edge at every neighboring column. The rows of these new edges
+increase with their columns. If \(d\) were interior, their rows
+would pass from above the original row to below it, a contradiction.
+After reversal take \(d=5\). An extra edge at the second row
+of the first column must have smaller label and smaller column.
+The original row uses that label at a weakly later column, an
+inversion in its lane. Thus that second row would be a leaf.
+Swapping the axes covers columns.
+
+In each core component with a branch vertex, suppress degree-two
+paths to form a cubic multigraph. Weight each edge by its original
+path length. At a vertex \(u\), let \(s(u)\) be the sum of its
+three incident lengths, counting loops twice. The finite incidence
+certificates establish the following.
+\begin{enumerate}
+\item Every \(s(u)\) is at least nine.
+\item If \(s(u)=9\), its three paths have length three and lead
+to three distinct other branches.
+\item Each neighbor of an \(s=9\) vertex has \(s\ge11\).
+\end{enumerate}
+The enumeration retains all compatible endpoint identifications.
+At degree-one boundary vertices it retains one additional core
+edge each, recording if two boundary vertices use the same added
+edge. Other endpoint equalities may be split by refining rank
+orders. This preserves every strict comparison that already
+witnesses chronology. The CNF uses total orders on the ranks and
+points, and requires two of three strict comparisons for every
+earlier point. The companion programs generate the templates,
+derive refutations, and replay 1,819 positive-hint LRAT
+certificates with a separate unit-propagation checker.
+
+Each \(s=9\) vertex supplies three ports to \(s\ge11\) vertices,
+and each of the latter receives at most three. Therefore
+\(\sum_u s(u)\ge10v_3\), where \(v_3\) is the number of branch
+vertices. Every suppressed edge is counted twice. Cycle
+components can only increase the number \(m\) of core edges.
+The handshake identity gives \(2m=2v+v_3\), so \(m\le10v/9\).
+Restoring leaves adds at most one edge per vertex. This proves
+\[
+F(5,b,c)\le\left\lfloor\frac{10}{9}(b+c)\right\rfloor.
+\]
+A 12-edge theta with three paths of length four uses \(5+6\)
+projected ranks. Combining it with its transpose gives 24 points
+on square side 11. A separate bounded-kernel enumeration with
+checked witnesses gives \(F(5,n,n)=\lfloor24n/11\rfloor\) at
+\(n=0\), \(2\le n\le13\), and \(n=17\), with \(F(5,1,1)=1\).
+
+For every positive \(k\), concatenation on disjoint successive
+intervals in the last two axes gives superadditivity in the square
+side. Fekete's lemma and pair-projection injectivity give
+\[
+\alpha_k=\lim_{n\to\infty}\frac{F(k,n,n)}n
+=\sup_{n\ge1}\frac{F(k,n,n)}n
+=\sup_{b,c\ge1}\frac{2F(k,b,c)}{b+c}.
+\]
+The last equality uses a rectangle and its transpose on successive
+intervals. Thus \(24/11\le\alpha_5\le20/9<\sqrt5\).
+Summing over restrictions to five labels gives
+\(\alpha_k\le4k/9\) for \(k\ge5\).
+In general the endpoint degree inequality gives
+\(\sum_v d(v)^2\le(k+1)m\) and hence \(4m\le(k+1)v\) for a
+nonempty incidence graph.
+
+For a positive partition \(k_1+\cdots+k_r\le k\), take a common
+multiple \(T\). Put block \(i\) on \(k_i\) successive label ranks
+and \(T/k_i\) successive row ranks. Enumerate every pair within a
+block lexicographically and give it a distinct increasing column,
+using the same \(T\) columns for each block. This is chronological
+because distinct blocks increase both labels and rows, while an
+internal comparison increases a column and at least one other
+coordinate. The rectangle formula gives
+\[
+\alpha_k\ge \frac{2r}{1+\sum_i 1/k_i}.
+\]
+Take \(r\) nearest to \(\sqrt{k}\), and take the part sizes equal
+up to one. For \(k=qr+s\), the reciprocal sum equals
+\(r^2/k+s(r-s)/(q(q+1)k)\).
+Substitution gives \(\alpha_k\ge\sqrt{k}-O(k^{-1/2})\).
+
+\section{Amplification and a local relaxation}
+
+Lexicographic products preserve chronology and imply
+\(\alpha_{k\ell}\ge\alpha_k\alpha_\ell\). Monotonicity then gives
+\[
+\beta=\lim_{k\to\infty}\frac{\log\alpha_k}{\log k}
+=\sup_{k\ge2}\frac{\log\alpha_k}{\log k}.
+\]
+For a fixed \(a\ge2\), compare all \(k\) between \(a^j\) and
+\(a^{j+1}\), and let \(j\) tend to infinity. The cube conjecture
+implies \(\alpha_k\le\sqrt{k}\), since a rectangle and its two
+cyclic rotations produce a cube of side \(kbc\) with \(F(k,b,c)^3\)
+points \cite{gl}. Conversely \(\beta=1/2\) implies
+\(F(k,k,k)\le k\alpha_k\le k^{3/2}\).
+In particular the conjecture is equivalent to a uniform
+\(\alpha_k\le k^{1/2+o(1)}\).
+
+There is an equivalent weighted formulation. For each supported
+law \(P\), write \(H(P)\) for its entropy and \(H(X),H(Y),H(Z)\)
+for the marginal entropies. Optimizing the normalized trilinear
+sum is equivalent to testing \(2H(P)\le H(X)+H(Y)+H(Z)\) for every
+\(P\). Indeed, for unit weights, the log-sum variational formula
+is
+\[
+\log\sum_{(x,y,z)\in S}u_xv_yw_z
+=\max_P\left(H(P)+\mathbb E_P\log(u_Xv_Yw_Z)\right).
+\]
+For fixed \(P\), maximizing each expectation over its unit
+vector gives minus half the corresponding marginal entropy
+by relative entropy. A strict entropy violation survives rational
+approximation. In lexicographic powers, take words with exact
+point multiplicities in those proportions. The multinomial
+counts have exponential rates \(H(P)\) for the points and the
+marginal entropies for the ranks. The product with both cyclic
+rotations gives a cubical violation. An ordinary cubical violation
+already gives a weighted violation with uniform axis weights.
+The width-four theorem therefore forces a weighted witness to
+use at least five positive-support ranks on every axis.
+
+The fixed-width exponent itself has the asymmetric expression
+\[
+\beta=\sup_{\substack{P\text{ on a chronological support}\\ H(X)>0}}
+      \frac{2H(P)-H(Y)-H(Z)}{2H(X)}.
+\]
+For the lower bound on \(\beta\), take a rational law \(P\) and its
+type class with \(M\) points and marginal word counts \(A,B,C\).
+Its product with its last-axis transpose has width at most
+\(A^2\), square side at most \(BC\), and \(M^2\) points.
+Using \(\alpha_{A^2}\ge M^2/(BC)\) and Stirling's formula yields
+the claimed ratio. Rational approximation extends the bound to
+every finite law with \(H(X)>0\).
+For the upper bound take the uniform law on a maximizing
+width-\(k\) square with \(m>n\) points. Then \(H(P)=\log m\),
+\(H(X)\le\log k\), and \(H(Y)+H(Z)\le2\log n\).
+The ratio is at least \(\log(m/n)/\log k\).
+A square with \(m>n\) uses multiple labels by projection
+injectivity, so its denominator is positive. Letting \(n\)
+tend to infinity and then taking the supremum over \(k\)
+proves the reverse bound.
+
+The first ten-point grid in Gowers and Long's Section 3.3 has
+two labels appearing three times and two appearing twice.
+They use distortion and products to exceed exponent \(3/2\)
+for comparable triples \cite{gl}. We use their support
+\[
+\begin{split}
+\{&(1,1,1),(2,1,3),(4,2,3),(1,2,2),(3,5,2),\\
+  &(4,5,5),(2,3,5),(1,3,4),(4,4,4),(3,4,1)\}
+\end{split}
+\]
+with additional local restrictions. The minimum number of used
+ranks in total for subsets of sizes 1 through 6 is
+\(v=(3,5,7,8,10,11)\). The support is 2-comparable, but it has a
+directed majority triangle.
+
+These minima are lower bounds preserved under products. For at
+most six selected product points, group them by their top point.
+A group of size \(s\) contributes at least \(v(s)-3\) extra ranks
+over its three top ranks. A singleton cannot erase extras. A pair
+of groups can share at most one top rank by the two-point bound.
+When one of the groups has size two, at most one extra is lost
+through this overlap. Two size-three groups can lose at most two.
+For three size-two groups, at most two duplicate top ranks occur
+among their nine incidences, and each loses at most one extra.
+The only partitions with multiple nonsingleton groups give the
+following lower bounds.
+\[
+\begin{array}{c|rrrrrrrr}
+\text{partition}&2+2&3+2&2+2+1&4+2&3+3&3+2+1&2+2+2&2+2+1+1\\
+\hline
+\text{lower bound}&8&10&10&11&11&12&11&11
+\end{array}
+\]
+In the remaining cases there is at most one nonsingleton group,
+and \(v(m)+v(s)-3\) suffices for \(m\) groups with largest size \(s\).
+Lexicographic comparison preserves 2-comparability.
+
+Give the six points in labels 1 and 4 weight 9 each and the
+other four points weight 5 each, then normalize by 74. The
+three marginal mass vectors are \((27,10,10,27)\) and two
+permutations of \((18,14,14,14,14)\).
+Fixed-composition products and cyclic rotation give cubical
+exponent \(3H(P)/(H(X)+H(Y)+H(Z))>1.5157\), keeping all five
+local restrictions. Clearing logarithms reduces this last
+comparison to
+\(2^{1401522}3^{306738}7^{1697584}>5^{296860}37^{1144854}\).
+The finite length-370 type already beats the cubic exponent
+threshold, as certified by an integer factorial comparison.
+Thus those local exclusions cannot enforce the cube bound for
+comparable sets. Chronology remains essential.
+
+A second antecedent already gives a finite example satisfying
+these exclusions. The published tripod data of
+\"Osterg{\aa}rd and P\"oll\"anen contain a 23-point comparable
+support in \([8]^3\) with the same six support minima
+\cite{ostergard}. The support minima were checked directly from
+the published matrix. Since \(23^2>8^3\), the ordinary powers of
+that support give exponent \(\log 23/\log 8>3/2\) under the same
+local restrictions. Its uniform type classes give an exponent
+of approximately \(1.51317\). The reweighted calculation above
+gives a larger explicit value for this relaxation.
+
+\section{Attribution and verification}
+
+The induced-matching framework is from Loh and Gowers--Long.
+The digit construction, the comparable ten-point seed, and its
+qualitative amplification are from Gowers--Long. Our additional
+relaxation result tracks the local exclusions under products.
+The fixed-width bounds and the strengthened weighted width-four
+statement are presented with provisional priority. Related
+computations were reported at EURO 2022 and MATCOS 2022
+\cite{euro,matcos}. The available abstracts and proceedings did
+not disclose the data or formulas necessary for comparison.
+
+The two exact square formulas and both width-four rectangular
+bounds were checked in Lean 4.33.1 against the original Formal
+Conjectures order. The geometric bound has a separate proof based
+on counting components and two kernel-checked forbidden trees. The checked declarations use only
+\texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}.
+The weighted width-four theorem and the width-five bounds have
+separate exact computational certificates.
+Lean checks the original relaxation seed, its support minima,
+the lexicographic comparison and numerical closure table, and
+two factorial comparisons. The cardinality argument for support
+closure and the entropy passage are mathematical proofs here.
+The repository records verification scope and further Lean
+components. Govind Ramanan directed the research and is
+responsible for the manuscript. Codex and specialized subagents
+developed mathematical arguments, formalizations, computations
+and priority searches. Claude Opus independently reviewed
+the weighted path argument, bounded tripod certificates and
+width-five discharging arithmetic.
+
+\begin{thebibliography}{9}\raggedright
+\bibitem{loh} P.-S. Loh. Directed paths: from Ramsey to Ruzsa and Szemer\'edi.
+\emph{Combinatorics, Probability and Computing} 25 (2016), 942--944.
+\url{https://arxiv.org/abs/1505.07312}.
+\bibitem{gl} W. T. Gowers and J. Long. The length of an \(s\)-increasing
+sequence of \(r\)-tuples. \emph{Combinatorics, Probability and Computing}
+30 (2021), 686--721. \url{https://doi.org/10.1017/S0963548320000371}.
+\bibitem{twy} J. Tidor, V. Y. Wang and B. Yang.
+1-color-avoiding paths, special tournaments, and incidence geometry.
+\url{https://arxiv.org/abs/1608.04153}.
+\bibitem{ostergard} P. R. J. \"Osterg{\aa}rd and A. P\"oll\"anen.
+New results on tripod packings. \emph{Discrete \& Computational Geometry}
+61 (2019), 271--284. \url{https://doi.org/10.1007/s00454-018-0012-2}.
+Matrix data at \url{https://doi.org/10.5281/zenodo.1230276}.
+\bibitem{smith} J. H. Smith. Some properties of the spectrum of a graph.
+\emph{Combinatorial Structures and Their Applications}, Gordon and Breach,
+1970, pp.~403--406.
+\bibitem{euro} B. Zavalnij and S. Szab\'o. Reducing transitive tournament problem to clique problem.
+EURO 2022, Espoo, session TC-13, p.~159.
+\url{https://www.euro-online.org/conf/admin/tmp/program-euro32.pdf}.
+\bibitem{matcos} B. Slivnik and U. \v{C}ibej. A new exact bound for the length of a
+2-increasing sequence. Short paper abstract, MATCOS-22, Koper, 2022, p.~17.
+\url{https://matcos.iam.upr.si/en/resources/files/published-material/matcos-22-booklet.pdf}.
+\end{thebibliography}
+\end{document}

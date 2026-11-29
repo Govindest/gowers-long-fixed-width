@@ -1,0 +1,18 @@
+{"edges": 1, "counts": {}}
+{"edges": 2, "counts": {}}
+{"edges": 3, "counts": {}}
+{"edges": 4, "counts": {}}
+{"edges": 5, "counts": {}}
+{"edges": 6, "counts": {}}
+{"edges": 7, "counts": {}}
+{"edges": 8, "counts": {}}
+{"edges": 9, "counts": {}}
+{"edges": 10, "counts": {}}
+{"edges": 11, "counts": {}}
+{"edges": 12, "counts": {}}
+{"edges": 13, "counts": {}}
+{"edges": 14, "counts": {}}
+{"edges": 15, "counts": {"non-bipartite": 12, "UNSAT": 2}}
+{"edges": 16, "counts": {"non-bipartite": 76, "UNSAT": 19}}
+{"edges": 17, "counts": {"non-bipartite": 239, "UNSAT": 37}}
+{"edges": 18, "counts": {"non-bipartite": 510, "UNSAT": 110}}

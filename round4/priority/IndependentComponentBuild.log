@@ -1,0 +1,53 @@
+8278c5285053792ac8a7466f65cac36759009ec22e31eab284f237ac799d5adc  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/WidthThree.lean
+8b063d3226933ad88e0a1bfbfc94176e7e9c2a93d5a8ba42dac778a6d39f7f02  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/WidthFourDescent.lean
+15c601f65b6260525d186621edd10d85a64b13d577fd4533d5288d135f60da31  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/WidthFourCore.lean
+14f462681bc41c26356610f6a7202b47ce02c3486289fdab629dcf5d0b3b882b  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/WidthFourAdditive.lean
+e71f6be1e9c20a82f14d83062a4f6db2da9def2c8ae9648537afae1a88a13332  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/WidthFourUpper.lean
+6b362c43d11272afd1221d26835f02d672252b995344e158bf76cc33053e08c0  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/RectangularCounting.lean
+75be89a4f023a6b584608562f383ff960477971e5566e953bfe340a5878265cf  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/IncidenceBridge.lean
+5ea4102ffa27b5bee3440eb36401f55c9649ded9e9fb7342b3dcc49f8321af4a  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/ComponentCount.lean
+5fc20e91f9170a76ea11b2243737849b3ccfbadad1d7fb99c1b9f917724d7a5b  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/ComponentHandshake.lean
+963fc0cdec21907eaa9d8b73cc190c9fea8cb8fcf3c5c882a1f8bcb680aacd94  /var/folders/5y/l5qt4gl938xb25w787m0try00000gn/T/tmp.kxRZ19Z2lX/src/ReweightedCertificate.lean
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+/Users/govindramanan/MathLab/open-math-agents1/.oma/formal-conjectures/FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:155:8: warning: declaration uses `sorry`
+/Users/govindramanan/MathLab/open-math-agents1/.oma/formal-conjectures/FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:223:8: warning: declaration uses `sorry`
+/Users/govindramanan/MathLab/open-math-agents1/.oma/formal-conjectures/FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:240:8: warning: declaration uses `sorry`
+/Users/govindramanan/MathLab/open-math-agents1/.oma/formal-conjectures/FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:285:8: warning: declaration uses `sorry`
+/Users/govindramanan/MathLab/open-math-agents1/.oma/formal-conjectures/FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:292:8: warning: declaration uses `sorry`
+/Users/govindramanan/MathLab/open-math-agents1/.oma/formal-conjectures/FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean:299:8: warning: declaration uses `sorry`
+'GowersLongWidthThree.widthThree_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.no_alternating_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.rectangular_eq_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthThree.widthThree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFourDescent.no_normalized_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFourDescent.Core.no_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.row_degree_two_of_no_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.support_ge_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.twoRegular_of_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.tight_square_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.oriented_core_row_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.oriented_core_col_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.oriented_core_row_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.square_upper_of_cycleMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.additive_upper_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_upper_list_of_cycleMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.noExceptional_of_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.widthFour_upper_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRectangular.rectangular_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRectangular.rectangular_of_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRectangular.rectangular_balanced' depends on axioms: [propext]
+'GowersLongRectangular.rectangular_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongRectangular.rectangular_subbound' depends on axioms: [propext]
+'GowersLongWidthFour.incidence_subgraphIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.cycle_indices_twoRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.cycle_component_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.coresIsolated_of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.occupiedEdgesEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.occupiedGraph_tree_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_of_connected_restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_subcubic_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_of_connected_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_degree_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongWidthFour.rectangular_of_subcubic_branch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongReweighted.type_class_length_320' depends on axioms: [propext]
+'GowersLongReweighted.type_class_length_370' depends on axioms: [propext]

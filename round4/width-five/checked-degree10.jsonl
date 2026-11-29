@@ -1,0 +1,4 @@
+{"family": [1, 3, 6], "patterns": 56, "learned_clauses": 92814, "cnf_lrat_sha256": "292dfbb142784c6e0dc613f611320c96e22d9a617d268e3f8b4bbf296ecdc9b2"}
+{"family": [2, 3, 5], "patterns": 56, "learned_clauses": 137171, "cnf_lrat_sha256": "46ce32d4b186a4eb5e87e49f9b6bc790f7593c1e7eeda0b440580caca9781f3e"}
+{"family": "joint (3,3,3)-(3,3,4) with one coincident terminal", "patterns": 19, "learned_clauses": 97814, "cnf_lrat_sha256": "a16e69bf6a19c3a538c00190ab16e26e2122b5f36d0e8bdcf348c10b72f0c1bf"}
+{"family": "joint (3,3,3)-(3,3,4) with all distinct terminals", "patterns": 247, "learned_clauses": 1116282, "cnf_lrat_sha256": "6e51ce63fc486ab0b0796897f01a613997ed08c92084d66bbb0d62f0906be922"}

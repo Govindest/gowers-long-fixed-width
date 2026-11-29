@@ -1,0 +1,4 @@
+{"coincident": true, "patterns": 19}
+{"coincident": true, "counts": {"UNSAT": 19}}
+{"coincident": false, "patterns": 247}
+{"coincident": false, "counts": {"UNSAT": 247}}

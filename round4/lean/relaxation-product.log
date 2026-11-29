@@ -1,0 +1,3 @@
+'GowersLongRelaxation.comparable_pack' depends on axioms: [propext, Quot.sound]
+'GowersLongRelaxation.product_support_table' depends on axioms: [propext]
+'GowersLongRelaxation.product_support_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]

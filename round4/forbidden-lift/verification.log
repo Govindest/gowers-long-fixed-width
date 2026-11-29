@@ -1,0 +1,13 @@
+/Users/govindramanan/MathLab/research-state/codex/novel-discovery/gowers-long/round4/forbidden-lift/ForbiddenLift.lean:211:57: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/Users/govindramanan/MathLab/research-state/codex/novel-discovery/gowers-long/round4/forbidden-lift/ForbiddenLift.lean:214:57: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'GowersLongForbiddenTrees.hasRanks_of_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.not_incidence_t124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.not_incidence_p2plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.not_patternEmbedding_t124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.not_patternEmbedding_p2plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.noTripod124_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GowersLongForbiddenTrees.noExtendedDoubleStar_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]

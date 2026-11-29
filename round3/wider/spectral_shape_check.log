@@ -1,0 +1,6 @@
+T(2,2,3) {'labelings': 48, 'ranked': 16, 'cyclic': 16, 'chronological': 0}
+T(1,3,4) {'labelings': 192, 'ranked': 18, 'cyclic': 18, 'chronological': 0}
+T(1,2,6) {'labelings': 384, 'ranked': 76, 'cyclic': 76, 'chronological': 0}
+D(3)+ {'labelings': 96, 'ranked': 16, 'cyclic': 16, 'chronological': 0}
+D(4)+ {'labelings': 192, 'ranked': 8, 'cyclic': 8, 'chronological': 0}
+Weighted path prefix {'labelings': 24, 'ranked': 12, 'cyclic': 12, 'chronological': 0}
