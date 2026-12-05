@@ -1,6 +1,6 @@
 # Palomar verification of gowers-long-fixed-width
 
-This package compares the exact width-three equality. It uses the published Gowers–Long and Loh framework and imports the problem setup from Formal Conjectures at the pinned revision. OpenAI Codex and specialized research agents contributed proof development, Lean formalization, computation and verification.
+This package compares the exact width-three equality. It uses the published Gowers–Long and Loh framework and includes the exact problem definitions and necessary lemmas excerpted from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53), with its Apache-2.0 notice retained. OpenAI Codex and specialized research agents contributed proof development, Lean formalization, computation and verification.
 
 Govind Ramanan directed and coordinated the AI-assisted research and verification and is the responsible maintainer of this Lean package. The AI proof and implementation contributions are credited above. The project metadata records human responsibility and publication credit.
 

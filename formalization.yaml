@@ -18,7 +18,13 @@ sources:
   - title: The length of an s-increasing sequence of r-tuples
     type: paper
     id: https://arxiv.org/abs/1609.08688
+    authors: [W. T. Gowers, J. Long]
     relationship: background
+  - title: Formal Conjectures definitions for two-increasing sequences
+    type: formalization
+    id: https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53
+    relationship: background
+    note: The definitions and helper lemmas are excerpted with the upstream license notice; the width-three upper and lower proofs come from the companion repository.
 status:
   scope: The exact width-three result.
   sorry_count: 0

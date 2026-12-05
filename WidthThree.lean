@@ -1,6 +1,6 @@
 module
 
-public import FormalConjectures.Arxiv.«1609.08688».sIncreasingrTuples
+public import GowersLongDefinitions
 
 @[expose] public section
 
