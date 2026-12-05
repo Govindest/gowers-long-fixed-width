@@ -34,6 +34,10 @@ end Arxiv.«1609.08688»
 namespace GowersLongWidthThree
 open Arxiv.«1609.08688»
 
+-- Keep the numerical Fin index proof shared with the proof module.
+abbrev Point := ℕ × ℕ × ℕ
+def point (a : Fin 3 → ℕ) : Point := (a 0, a 1, a 2)
+
 def InRectangle (a b c : ℕ) (s : List (Fin 3 → ℕ)) : Prop :=
   ∀ v ∈ s, v 0 ∈ Set.Icc 1 a ∧ v 1 ∈ Set.Icc 1 b ∧ v 2 ∈ Set.Icc 1 c
 
