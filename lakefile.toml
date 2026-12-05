@@ -1,4 +1,4 @@
-name = "gowers_width_three_palomar"
+name = "gowers_width_four_palomar"
 defaultTargets = ["Challenge", "Solution"]
 
 [[require]]
@@ -20,3 +20,21 @@ name = "WidthThreeUpper"
 
 [[lean_lib]]
 name = "GowersLongDefinitions"
+
+[[lean_lib]]
+name = "WidthFourLower"
+
+[[lean_lib]]
+name = "WidthFourDescent"
+
+[[lean_lib]]
+name = "WidthFourCore"
+
+[[lean_lib]]
+name = "WidthFourAdditive"
+
+[[lean_lib]]
+name = "WidthFourUpper"
+
+[[lean_lib]]
+name = "WidthFour"

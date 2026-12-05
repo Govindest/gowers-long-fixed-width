@@ -1,7 +1,7 @@
-name: Palomar full Comparator preflight — Gowers–Long width three
+name: Palomar full Comparator preflight — Gowers–Long width four
 on:
   push:
-    branches: [mathlab-palomar-width-three]
+    branches: [mathlab-palomar-width-four]
 permissions:
   contents: read
 jobs:
@@ -11,7 +11,7 @@ jobs:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
       pipeline_commit: c24b5f1d249c7ada417b13c4875b126a40b693eb
-      request_id: gowers300001
+      request_id: gowers400001
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"formalization_metadata_path":"formalization.yaml","comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+      options: '{"formalization_metadata_path":"formalization.yaml","comparator_config_path":"comparator-width-four.json","authorization_relationship":"I am a responsible author or maintainer"}'

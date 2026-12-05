@@ -1,9 +1,10 @@
 version: v0.4
 project:
-  name: "The Gowers–Long rectangular maximum at width three"
+  name: "The Gowers–Long rectangular maximum at width four"
   description: >-
     This formalization proves that the maximum length of a two-increasing
-    sequence in a box of side lengths 3, n, and n is floor(8n/5).
+    sequence in a box of side lengths 4, n, and n is 2n minus n modulo 2, and that its
+    length in a box of side lengths 4, m, and n is at most m+n.
   license: Apache-2.0
   authors: [Govind Ramanan]
   responsible_maintainers: [Govind Ramanan]
@@ -14,7 +15,7 @@ sources:
     type: formalization
     id: https://github.com/Govindest/gowers-long-fixed-width/tree/94ca0bebe2c7e09ec76bb504218283cfc4a7edc1
     relationship: formalizes
-    note: This submission replays and exposes the published width-three theorem in the same repository.
+    note: This submission replays and exposes the published width-four theorem in the same repository.
   - title: The length of an s-increasing sequence of r-tuples
     type: paper
     id: https://arxiv.org/abs/1609.08688
@@ -24,9 +25,9 @@ sources:
     type: formalization
     id: https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53
     relationship: background
-    note: The definitions and helper lemmas are excerpted with the upstream license notice; the width-three upper and lower proofs come from the companion repository.
+    note: The definitions and helper lemmas are excerpted with the upstream license notice; the width-four upper and lower proofs come from the companion repository.
 status:
-  scope: The exact width-three result.
+  scope: The exact width-four result.
   sorry_count: 0
   axioms: [propext, Classical.choice, Quot.sound]
 automation:
@@ -41,8 +42,11 @@ automation:
 review:
   status: Verified locally by Lean.
 alignment:
-  namespace: GowersWidthThreePalomar
+  namespace: GowersWidthFourPalomar
   statements:
-    - lean: GowersWidthThreePalomar.width_three_exact
+    - lean: GowersWidthFourPalomar.width_four_exact
+      module: Solution
+      status: proved
+    - lean: GowersWidthFourPalomar.width_four_rectangular_upper
       module: Solution
       status: proved

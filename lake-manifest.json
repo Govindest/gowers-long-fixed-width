@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "gowers_width_three_palomar",
+  "name": "gowers_width_four_palomar",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

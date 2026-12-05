@@ -47,10 +47,12 @@ noncomputable def rectangularMaximalLength (a b c : ℕ) : ℕ :=
 
 end GowersLongWidthThree
 public section
-namespace GowersWidthThreePalomar
+namespace GowersWidthFourPalomar
 open GowersLongWidthThree
 
-theorem width_three_exact (n : ℕ) :
-    rectangularMaximalLength 3 n n = 8 * n / 5 :=
-  by sorry
-end GowersWidthThreePalomar
+theorem width_four_exact (n : ℕ) :
+    rectangularMaximalLength 4 n n = 2*n - n % 2 := by sorry
+
+theorem width_four_rectangular_upper (m n : ℕ) :
+    rectangularMaximalLength 4 m n ≤ m+n := by sorry
+end GowersWidthFourPalomar
