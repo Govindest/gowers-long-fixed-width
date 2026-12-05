@@ -1,0 +1,42 @@
+version: v0.4
+project:
+  name: "The Gowers–Long rectangular maximum at width three"
+  description: >-
+    This formalization proves that the maximum length of a two-increasing
+    sequence in a box of side lengths 3, n, and n is floor(8n/5).
+  license: Apache-2.0
+  authors: [Govind Ramanan]
+  responsible_maintainers: [Govind Ramanan]
+classification:
+  arxiv: [math.CO, math.LO]
+sources:
+  - title: Fixed-width bounds for the Gowers–Long problem
+    type: formalization
+    id: https://github.com/Govindest/gowers-long-fixed-width/tree/94ca0bebe2c7e09ec76bb504218283cfc4a7edc1
+    relationship: formalizes
+    note: This submission replays and exposes the published width-three theorem in the same repository.
+  - title: The length of an s-increasing sequence of r-tuples
+    type: paper
+    id: https://arxiv.org/abs/1609.08688
+    relationship: background
+status:
+  scope: The exact width-three result.
+  sorry_count: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      framework: MathLab
+  notes: >-
+    Govind Ramanan directed and coordinated the AI-assisted research and
+    verification and is the responsible maintainer. The human project credit
+    records that contribution. Substantive proofs, Lean implementations and
+    verification involved AI agents as detailed in the README.
+review:
+  status: Verified locally by Lean.
+alignment:
+  namespace: GowersWidthThreePalomar
+  statements:
+    - lean: GowersWidthThreePalomar.width_three_exact
+      module: Solution
+      status: proved

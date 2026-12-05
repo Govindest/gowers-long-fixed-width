@@ -1,0 +1,19 @@
+name = "gowers_width_three_palomar"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures.git"
+rev = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "WidthThree"
+
+[[lean_lib]]
+name = "WidthThreeUpper"
