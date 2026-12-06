@@ -1,7 +1,7 @@
 name: Palomar full Comparator preflight — Gowers–Long width four
 on:
   push:
-    branches: [mathlab-palomar-width-four]
+    branches: [mathlab-palomar-width-four-editorial]
 permissions:
   contents: read
 jobs:

@@ -11,21 +11,23 @@ project:
 classification:
   arxiv: [math.CO, math.LO]
 sources:
-  - title: Fixed-width bounds for the Gowers–Long problem
-    type: formalization
-    id: https://github.com/Govindest/gowers-long-fixed-width/tree/94ca0bebe2c7e09ec76bb504218283cfc4a7edc1
+  - title: Fixed-width bounds for two-increasing sequences
+    type: paper
+    id: https://github.com/Govindest/gowers-long-fixed-width/blob/94ca0bebe2c7e09ec76bb504218283cfc4a7edc1/round4/manuscript/fixed_width.pdf
     relationship: formalizes
-    note: This submission replays and exposes the published width-four theorem in the same repository.
+    note: The companion mathematical account of the exact square and rectangular upper formulas.
   - title: The length of an s-increasing sequence of r-tuples
     type: paper
     id: https://arxiv.org/abs/1609.08688
     authors: [W. T. Gowers, J. Long]
     relationship: background
-  - title: Formal Conjectures definitions for two-increasing sequences
-    type: formalization
-    id: https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53
-    relationship: background
-    note: The definitions and helper lemmas are excerpted with the upstream license notice; the width-four upper and lower proofs come from the companion repository.
+related_formalizations:
+  - id: https://github.com/Govindest/gowers-long-fixed-width/tree/94ca0bebe2c7e09ec76bb504218283cfc4a7edc1
+    relationship: adapts
+    note: The earlier Lean proof is ported and re-exposed through the two registry declarations.
+  - id: https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53
+    relationship: adapts
+    note: Reuses two-increasing sequence definitions and helper lemmas with original notices.
 status:
   scope: The exact width-four result.
   sorry_count: 0
